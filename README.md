@@ -201,7 +201,7 @@ A execução requer o Appium Server ativo, o ambiente da plataforma devidamente 
 
 ## 12. Integração contínua
 
-O projeto não possui pipeline de CI/CD configurada devido à indisponibilidade da aplicação sob teste neste repositório, necessária para a execução dos testes automatizados.
+O projeto não possui pipeline de CI/CD configurada devido à ausência da aplicação sob teste neste repositório, necessária para a execução dos testes automatizados.
 
 ## 13. Resultados
 
