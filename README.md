@@ -26,13 +26,13 @@ Aplicativo de onboarding de uma cooperativa, utilizado para validar o fluxo de p
 
 ## 4. Tecnologias utilizadas
 
-- **Java:** linguagem utilizada no desenvolvimento dos testes.
 - **Appium:** framework de automação de aplicações mobile.
 - **Appium Java Client 7.3.0:** biblioteca de integração entre Java e Appium.
-- **Selenium Server 3.141.59:** dependência utilizada na integração com os recursos de automação.
+- **Java:** linguagem utilizada no desenvolvimento dos testes.
 - **TestNG 7.1.0:** framework para organização e execução dos testes.
 - **Hamcrest 1.3:** biblioteca de apoio às verificações.
 - **Gradle:** ferramenta de gerenciamento de dependências e execução do projeto.
+- **Selenium Server 3.141.59:** dependência utilizada na integração com os recursos de automação.
 
 ## 5. Estratégia de testes
 
@@ -73,11 +73,11 @@ A automação utiliza o padrão **Page Object Model (POM)** para separar os elem
 
 A arquitetura está organizada em componentes com responsabilidades específicas:
 
-- **Locators:** centralização dos identificadores de elementos, separados por plataforma.
-- **Screens:** encapsulamento dos elementos e das interações com as telas.
 - **Tests:** implementação dos cenários automatizados e respectivas validações.
-- **Utils:** métodos auxiliares, interações e recursos de sincronização.
+- **Screens:** encapsulamento dos elementos e das interações com as telas.
+- **Locators:** centralização dos identificadores de elementos, separados por plataforma.
 - **BaseTest:** estrutura compartilhada para configuração, inicialização e encerramento do driver.
+- **Utils:** métodos auxiliares, interações e recursos de sincronização.
 
 A configuração de execução utiliza arquivos XML do TestNG, permitindo organizar a execução por plataforma e disponibilizar uma configuração para execução paralela.
 
