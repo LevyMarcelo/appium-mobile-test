@@ -2,7 +2,7 @@
 
 ## 1. Visão geral do projeto
 
-Projeto de automação de testes mobile com Appium e Java, aplicando práticas de organização e reutilização de componentes, além de validação funcional em dispositivos Android e iOS.
+Projeto de automação de testes mobile multiplataforma com Appium e Java, aplicando práticas de organização e reutilização de componentes, além de validação funcional em dispositivos Android e iOS.
 
 ## 2. Objetivos
 
@@ -199,8 +199,20 @@ src/test/resources/suites/
 
 A execução requer o Appium Server ativo, o ambiente da plataforma devidamente configurado e a aplicação sob teste disponível para utilização.
 
-## 12. Resultados
+## 12. Integração contínua
+
+O projeto não possui pipeline de CI/CD configurada devido à indisponibilidade da aplicação sob teste neste repositório, necessária para a execução dos testes automatizados.
+
+## 13. Resultados
 
 O projeto foi executado e validado em ambientes Android e iOS.
 
 O fluxo automatizado realiza o preenchimento dos dados pessoais e verifica a navegação.
+
+## 14. Contexto acadêmico
+
+Este projeto foi desenvolvido como parte do Trabalho de Conclusão de Curso (TCC) da pós-graduação na Universidade Federal do Rio Grande do Sul (UFRGS), relacionado à automação de testes em aplicativos móveis.
+
+O trabalho contemplou diferentes abordagens de automação para o mesmo aplicativo, utilizando Appium, Espresso e XCTest.
+
+**TCC:** [Automação de testes em aplicativos móveis - UFRGS](https://lume.ufrgs.br/handle/10183/231554)
